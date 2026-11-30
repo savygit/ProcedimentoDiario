@@ -33,6 +33,9 @@ bdnfe0012.sql.tar.gz**T**S
 bdnfe0013.sql.tar.gz**T**S
 bdnfe0014.sql.tar.gz**T**S
 bdnfe0016.sql.tar.gz**T**S
+bdnfe0017.sql.tar.gz**T**S
+bdnfe0018.sql.tar.gz**T**S
+bdnfe0019.sql.tar.gz**T**S
 bdbrajap.sql.tar.gz**T**N
 bdbralog.sql.tar.gz**T**N
 AppColetasJap.zip**T**N
